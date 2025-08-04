@@ -1,0 +1,174 @@
+.signupsection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f5f5;
+    padding: 100px;
+}
+
+.formulairecontainer {
+    background-color: #100606;
+    padding: 50px;
+    border-radius: 12px;
+    box-shadow: 1px 2px 10px hsl(39, 54%, 45%);
+    width: 100%;
+    max-width: 450px;
+    border: 1px solid hsl(39, 54%, 45%);
+}
+
+h2 {
+    text-align: center;
+    background: linear-gradient(to right,hsl(39, 54%, 15%),hsl(39, 54%, 75%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+    font-size: 27px;
+}
+
+.subtitle {
+    text-align: center;
+    background: linear-gradient(to right, white,rgb(35, 35, 35));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.inputGroup {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.inputIcon {
+    position: absolute;
+    left: 15px;
+    color: #666;
+    font-size: 15px;
+}
+
+.inputGroup input {
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    border: 1px solid hsl(30, 25%, 98%) ;
+    background-color: #100606;
+    color: hsl(39, 54%, 45%);
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 0.3s;
+}
+
+.inputGroup input:focus {
+    outline:none;
+    border-color: hsl(39, 54%, 45%);
+}
+
+.rememberMe {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    color: #666;
+}
+
+.rememberMe input {
+    width: auto;
+}
+
+.btn {
+    background: linear-gradient(to right,hsl(39, 54%, 75%), hsl(39, 54%, 15%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+   
+    background: linear-gradient(to right, black, white);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border-color: #ccc;
+    box-shadow: 1px 2px 10px hsl(39, 54%, 45%);
+    
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    color: hsl(39, 54%, 45%);
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+}
+
+.divider::before {
+    margin-right: 15px;
+}
+
+.divider::after {
+    margin-left: 15px;
+}
+
+.googleBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    background: linear-gradient(to right,hsl(39, 54%, 75%), hsl(39, 54%, 15%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.googleBtn:hover {
+    background: linear-gradient(to right, black, white);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    box-shadow: 1px 2px 10px hsl(39, 54%, 45%);
+}
+
+.googleIcon {
+    font-size: 18px;
+}
+
+.loginPrompt {
+    text-align: center;
+    margin-top: 1.5rem;
+    color: #666;
+    font-size: 15px;
+}
+
+.loginPrompt a {
+    color: hsl(39, 54%, 45%);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.loginPrompt a:hover {
+    text-decoration: underline;
+}

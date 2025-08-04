@@ -1,0 +1,162 @@
+[
+    {
+      "id": 1,
+      "title": "Blood Donation Camp",
+      "description": "Join us in saving lives by donating blood. Your contribution can make a difference.",
+      "date": "2023-11-18",
+      "location": "City Hospital",
+      "image": "blood-donation.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Disaster Relief Fundraiser",
+      "description": "Support families affected by natural disasters with your donations.",
+      "date": "2024-02-03",
+      "location": "City Hall",
+      "image": "disasterrelief.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Earth Day Clean-Up",
+      "description": "Join us in cleaning up local parks and beaches to celebrate Earth Day.",
+      "date": "2024-04-22",
+      "location": "Green Valley Park",
+      "image": "earth-day.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Toy Donation for Children",
+      "description": "Bring joy to children by donating toys this holiday season.",
+      "date": "2023-12-16",
+      "location": "Community Hall",
+      "image": "toy-donation.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Elderly Care Day",
+      "description": "Spend time with the elderly and provide them with essential supplies.",
+      "date": "2024-01-27",
+      "location": "Senior Citizens Home",
+      "image": "elderly-care.jpg"
+    },
+    {
+      "id": 6,
+      "title": "New Year's Clothing Drive",
+      "description": "Donate clothes to help those in need start the new year with dignity.",
+      "date": "2024-01-06",
+      "location": "City Collection Point",
+      "image": "clothing-drive.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Winter Blanket Drive",
+      "description": "Donate blankets to help keep vulnerable communities warm this winter.",
+      "date": "2023-11-25",
+      "location": "Community Center",
+      "image": "blanket-drive.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Food Bank Collection Day",
+      "description": "Help us collect non-perishable food items for families in need.",
+      "date": "2023-12-02",
+      "location": "Local Supermarket",
+      "image": "food-bank.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Charity Run for Education",
+      "description": "Run for a cause! All proceeds will fund education programs for underprivileged children.",
+      "date": "2023-12-09",
+      "location": "City Park",
+      "image": "charity-run.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Medical Camp for the Homeless",
+      "description": "Free health check-ups and medical services for the homeless.",
+      "date": "2023-12-23",
+      "location": "Shelter Home",
+      "image": "medical-camp.jpg"
+    },
+    {
+      "id": 11,
+      "title": "School Supplies Donation",
+      "description": "Provide school supplies to children in underserved communities.",
+      "date": "2024-01-13",
+      "location": "Local School",
+      "image": "school-supplies.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Clean Water Fundraiser",
+      "description": "Help us raise funds to install clean water systems in rural areas.",
+      "date": "2024-01-20",
+      "location": "Community Center",
+      "image": "clean-water.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Women's Empowerment Workshop",
+      "description": "Empower women through skill-building and entrepreneurship training.",
+      "date": "2024-02-10",
+      "location": "Women's Center",
+      "image": "women-empowerment.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Blood Donation Marathon",
+      "description": "A 24-hour blood donation event to support local hospitals.",
+      "date": "2024-02-17",
+      "location": "City Hospital",
+      "image": "blood-marathon.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Community Kitchen Opening",
+      "description": "Join us for the opening of a new community kitchen to feed the homeless.",
+      "date": "2024-02-24",
+      "location": "Downtown Area",
+      "image": "community-kitchen.jpg"
+    },
+    {
+      "id": 16,
+      "title": "Charity Auction for Education",
+      "description": "Bid on unique items to support education programs for children.",
+      "date": "2024-03-02",
+      "location": "Luxury Hotel Ballroom",
+      "image": "charity-auction.jpg"
+    },
+    {
+      "id": 17,
+      "title": "Eco-Friendly Fundraiser",
+      "description": "Support our environmental initiatives by attending this green fundraiser.",
+      "date": "2024-03-09",
+      "location": "Eco Center",
+      "image": "eco-fundraiser.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Health Awareness Walk",
+      "description": "Walk to raise awareness about health issues and support our medical programs.",
+      "date": "2024-03-16",
+      "location": "City Park",
+      "image": "health-walk.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Book Donation for Libraries",
+      "description": "Donate books to help us build libraries in underserved communities.",
+      "date": "2024-03-23",
+      "location": "Central Library",
+      "image": "book-donation.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Easter Food Drive",
+      "description": "Donate food to help families in need celebrate Easter with dignity.",
+      "date": "2024-03-30",
+      "location": "Community Center",
+      "image": "easter-food.jpg"
+    }
+  ]

@@ -1,0 +1,76 @@
+[
+    {
+      "id": 1,
+      "title": "Education for All",
+      "description": "We provide access to quality education for children in rural areas by building schools, training teachers, and supplying educational materials.",
+      "goals": [
+        "Build 10 new schools by 2025.",
+        "Train 100 teachers annually.",
+        "Provide scholarships to 500 students."
+      ],
+      "results": "5,000 children have already benefited from this program.",
+      "image": "education.jpg",
+      "buttonText": "Get Involved"
+    },
+    {
+      "id": 2,
+      "title": "Clean Water Initiative",
+      "description": "We install clean water systems in underserved communities to improve health and reduce waterborne diseases.",
+      "goals": [
+        "Install 50 water systems by 2025.",
+        "Educate communities on water hygiene."
+      ],
+      "results": "10,000 people now have access to clean water.",
+      "image": "water.jpg",
+      "buttonText": "Get Involved"
+    },
+    {
+      "id": 3,
+      "title": "Healthcare Outreach",
+      "description": "We organize medical camps and provide free healthcare services to remote communities.",
+      "goals": [
+        "Conduct 20 medical camps annually.",
+        "Provide free treatment to 5,000 patients."
+      ],
+      "results": "Over 2,000 patients treated in 2023.",
+      "image": "healthcare.jpg",
+      "buttonText": "Get Involved"
+    },
+    {
+        "id": 4,
+        "title": "Kofat Ramadan",
+        "description": "We provide food packages and organize community iftars to support families in need during the holy month of Ramadan.",
+        "goals": [
+          "Distribute 1,000 food packages to families in need.",
+          "Organize community iftars for 500 people daily.",
+          "Provide financial assistance to 200 families."
+        ],
+        "results": "Over 5,000 people benefited from our Ramadan initiatives in 2023.",
+        "image": "ramadan.jpg",
+        "buttonText": "Get Involved"
+      },
+    {
+      "id": 5,
+      "title": "Environmental Conservation",
+      "description": "We plant trees and promote sustainable farming practices to protect the environment.",
+      "goals": [
+        "Plant 10,000 trees annually.",
+        "Train 200 farmers in sustainable practices."
+      ],
+      "results": "20,000 trees planted in 2023.",
+      "image": "environment.jpg",
+      "buttonText": "Get Involved"
+    },
+    {
+      "id": 6,
+      "title": "Disaster Relief",
+      "description": "We provide emergency aid and support to communities affected by natural disasters.",
+      "goals": [
+        "Distribute food and supplies to 5,000 families.",
+        "Rebuild 100 homes destroyed by disasters."
+      ],
+      "results": "2,000 families supported in 2023.",
+      "image": "disaster-relief.jpg",
+      "buttonText": "Get Involved"
+    }
+  ]

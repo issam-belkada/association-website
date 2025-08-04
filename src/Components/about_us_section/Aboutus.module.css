@@ -1,0 +1,204 @@
+
+
+.aboutus {
+    padding-top: 120px;
+    background-color: #f9f9f9;
+    text-align: center;
+  }
+  
+  .aboutus h1 {
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 2rem;
+  }
+  .content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 4rem;
+  }
+  
+  .teamphoto {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+  
+  .disc {
+    max-width: 600px;
+    text-align: left;
+  }
+  
+  .whoarewe,
+  .ourmission,
+  .ourstory,
+  .ourvalues {
+    margin-bottom: 2rem;
+  }
+  
+  .whoarewe h1,
+  .ourmission h2,
+  .ourstory h2,
+  .ourvalues h2 {
+    font-size: 1.8rem;
+    color: #4CAF50;
+    margin-bottom: 1rem;
+  }
+  
+  .whoarewe p,
+  .ourmission p,
+  .ourstory p,
+  .ourvalues p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.8;
+  }
+  
+  .ourvalues ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .ourvalues ul li {
+    font-size: 1.1rem;
+    color: #555;
+    margin: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+  }
+  
+  .ourvalues ul li::before {
+    content: "✔";
+    color: #4CAF50;
+    font-size: 1.2rem;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .somefacts
+{
+    background-color: rgba(0, 0, 0, 0.863);
+    color: white;
+    width: 100%;
+}
+.keynumbers
+{
+    color: aliceblue;
+    background-color: rgb(0, 0, 0);
+    opacity: 0.8;
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+}
+.keynumbers div{
+    opacity: 0.8;
+    margin: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.keynumbers div h3,p{
+    text-align: center;
+}
+.span
+{
+    color: blue;
+}
+.fact{
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    padding-left:300px ;
+    padding-right:300px ;
+    flex-direction: column;
+}
+.factdisc
+{
+    width: 100%;
+}
+.fact .titre
+{
+    text-align: center;
+    font-size: 40px;
+    font-family: sans-serif;
+    color: white;
+}
+.cta
+{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    padding: 100px;
+    
+}
+.volunteerBtn{
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    width: 200px;
+    padding: 10px;
+    border: 2px solid hsl(120, 96%, 47%);
+    background: linear-gradient(to right,hsl(120, 96%, 47%), hsl(120, 96%, 87%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border-radius: 20px;
+    box-shadow: 1px 2px 10px hsl(120, 96%, 67%);
+    transition: 0.1s ease-in-out;
+    cursor: pointer;
+}
+.donateBtn{
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Poppins', sans-serif;
+    width: 200px;
+    padding: 10px;
+    border: 2px solid hsl(39, 54%, 45%);
+    background: linear-gradient(to right,hsl(25, 82%, 46%), hsl(25, 82%, 66%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border-radius: 20px;
+    box-shadow: 1px 2px 10px hsl(39, 54%, 45%);
+    transition: all 0.2s ease-in-out;
+    cursor: pointer;
+}
+.volunteerBtn:hover{
+    background: linear-gradient(to right,hsl(0, 0%, 4%), hsla(60, 1%, 32%, 0.663));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scale(1.05);
+    box-shadow: 2px 2px 20px hsl(0, 7%, 3%);
+}
+.donateBtn:hover{
+    background: linear-gradient(to right,hsl(0, 0%, 4%), hsla(60, 1%, 32%, 0.663));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transform: scale(1.05);
+    box-shadow: 2px 2px 20px hsl(0, 7%, 3%);
+}
+
+
+
+
+
+@media (max-width : 1200px)
+{
+    .fact{
+        padding: 50px;
+        display: flex;
+        justify-content: center;
+        padding-left:30px ;
+        padding-right:30px ;
+        flex-direction: column;
+    }
+}
+@media (max-width : 600px)
+{
+    .keynumbers div{
+        font-size: 15px;
+    }
+}
+

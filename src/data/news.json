@@ -1,0 +1,56 @@
+[
+    {
+      "id": 1,
+      "title": "Ensure Home for All Homeless People is a Goal of Our Organization",
+      "date": "February 21, 2017",
+      "author": "BT Oussey",
+      "comments": "5 comments",
+      "content": "Pelientesque habitant morbi tristique senectus et netus et malesuada ac fames turpis senectus morbi amet vestibulum tortor quam feugiat vitae eget sit [...]",
+      "image": "homeless.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Ensure Education for All Children",
+      "date": "February 26, 2017",
+      "author": "BT Oussey",
+      "comments": "3 comments",
+      "content": "Pelientesque habitant morbi tristique senectus et netus et malesuada ac fames turpis senectus morbi amet vestibulum tortor quam feugiat vitae eget sit [...]",
+      "image": "education1.jpg"
+    },
+    {
+      "id": 3,
+      "title": "New Initiative to Combat Climate Change",
+      "date": "March 15, 2017",
+      "author": "Jane Doe",
+      "comments": "7 comments",
+      "content": "Our new initiative aims to reduce carbon emissions by 20% over the next five years [...]",
+      "image": "climate-change.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Community Health Program Launched",
+      "date": "April 10, 2017",
+      "author": "John Smith",
+      "comments": "2 comments",
+      "content": "We have launched a new community health program to provide free medical check-ups [...]",
+      "image": "health-program.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Volunteers Needed for Summer Camp",
+      "date": "May 5, 2017",
+      "author": "Emily Davis",
+      "comments": "10 comments",
+      "content": "We are looking for volunteers to help with our annual summer camp for underprivileged children [...]",
+      "image": "summer-camp.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Fundraising Gala Success",
+      "date": "June 20, 2017",
+      "author": "Michael Brown",
+      "comments": "15 comments",
+      "content": "Our annual fundraising gala was a huge success, raising over $100,000 for our programs [...]",
+      "image": "gala.jpg"
+    }
+  ]

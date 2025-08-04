@@ -1,0 +1,141 @@
+
+
+
+
+.contactsection {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 4rem 1rem;
+    text-align: center;
+  }
+  
+  .sectionTitle {
+    margin: 0 auto 2rem;
+    font-size: 3rem;
+    background: linear-gradient(to right, #f5af19, #f12711);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    max-width: 1200px;
+  }
+  
+  .contactContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    gap: 3rem;
+  }
+  
+  .contactIntro {
+    max-width: 600px;
+  }
+  
+  .contactSubtitle {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    background: linear-gradient(to right, #f5af19, #f12711);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .contactDescription {
+    font-size: 1.1rem;
+    color: #ccc;
+    line-height: 1.6;
+  }
+  
+  .contactForm {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .formGroup {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+  }
+  
+  .formLabel {
+    margin-bottom: 0.5rem;
+    color: #f5af19;
+    font-weight: 500;
+  }
+  
+  .formInput {
+    padding: 0.8rem 1rem;
+    background-color: #2d2d2d;
+    color: #fff;
+    border: 1px solid #444;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .formInput:focus {
+    outline: none;
+    border-color: #f5af19;
+    box-shadow: 0 0 0 2px rgba(245, 175, 25, 0.2);
+  }
+  
+  .formTextarea {
+    min-height: 150px;
+    resize: vertical;
+  }
+  
+  .submitButton {
+    padding: 1rem 2rem;
+    background: linear-gradient(to right, #f5af19, #f12711);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    align-self: center;
+    width: 200px;
+  }
+  
+  .submitButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(241, 39, 17, 0.3);
+  }
+  
+  .submitButton:active {
+    transform: translateY(0);
+  }
+  
+  .visuallyHidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  
+  @media (max-width: 768px) {
+    .sectionTitle {
+      font-size: 2rem;
+    }
+    
+    .contactSubtitle {
+      font-size: 1.5rem;
+    }
+    
+    .contactContainer {
+      padding: 1rem;
+    }
+    
+    .submitButton {
+      width: 100%;
+    }
+  }

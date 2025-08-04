@@ -1,0 +1,122 @@
+[
+    {
+      "id": 1,
+      "name": "Alexander Gray",
+      "role": "CEO",
+      "image": "alexander-gray.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Melissa Marcus",
+      "role": "CTO",
+      "image": "sarah-johnson.jpg"
+    },
+    {
+      "id": 3,
+      "name": "John Aldewann",
+      "role": "Marketing Director",
+      "image": "john-aldewan.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Shika Stan",
+      "role": "Project Manager",
+      "image": "emily-davis.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Graham",
+      "role": "Developer",
+      "image": "graham.jpg"
+    },
+    {
+      "id": 6,
+      "name": "William",
+      "role": "Designer",
+      "image": "william.jpg"
+    },
+    {
+      "id": 7,
+      "name": "George",
+      "role": "Volunteer Coordinator",
+      "image": "george.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Electric Volunteer",
+      "role": "Volunteer",
+      "image": "electric-volunteer.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Sarah Johnson",
+      "role": "Finance Manager",
+      "image": "melissa-marcus.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Michael Brown",
+      "role": "HR Manager",
+      "image": "kim-so-hyon.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Emily Davis",
+      "role": "Community Manager",
+      "image": "shika-stan.jpg"
+    },
+    {
+      "id": 12,
+      "name": "David Wilson",
+      "role": "Data Analyst",
+      "image": "david-wilson.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Laura Martinez",
+      "role": "Content Writer",
+      "image": "laura-martinez.jpg"
+    },
+    {
+      "id": 14,
+      "name": "James Anderson",
+      "role": "Social Media Manager",
+      "image": "james-anderson.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Sophia Thomas",
+      "role": "Event Coordinator",
+      "image": "sophia-thomas.jpg"
+    },
+    {
+      "id": 16,
+      "name": "Daniel Garcia",
+      "role": "Volunteer",
+      "image": "daniel-garcia.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Olivia Rodriguez",
+      "role": "Volunteer",
+      "image": "olivia-rodriguez.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Matthew Lee",
+      "role": "Volunteer",
+      "image": "matthew-lee.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Emma Hernandez",
+      "role": "Volunteer",
+      "image": "emma-hernandez.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Noah Gonzalez",
+      "role": "Volunteer",
+      "image": "noah-gonzalez.jpg"
+    }
+  ]

@@ -1,0 +1,184 @@
+.nav {
+    background-color: #100606df;
+    padding: 15px 5%;
+    position: fixed;
+    width: 88.7%;
+    top: 0;
+    z-index: 10;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .navContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .logocontiner {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid hsl(39, 54%, 55%);
+  }
+  
+  .logoText {
+    color: hsl(39, 54%, 55%);
+    font-weight: bold;
+    font-size: 16px;
+    font-style: italic;
+  }
+  
+  .menuButton {
+    display: none;
+    background: none;
+    border: none;
+    color: hsl(39, 54%, 55%);
+    font-size: 24px;
+    cursor: pointer;
+
+
+  }
+  
+  .navLinks {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .navLinks ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    margin-top: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .navLinks a {
+    text-decoration: none;
+    color: hsl(39, 54%, 75%);
+    font-size: 16px;
+    transition: all 0.3s ease;
+    position: relative;
+
+  }
+  
+  .navLinks a:hover {
+    color: hsl(39, 54%, 55%);
+  }
+  
+  .navLinks a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: hsl(39, 54%, 55%);
+    transition: width 0.3s ease;
+  }
+  
+  .navLinks a:hover::after {
+    width: 100%;
+  }
+  
+  .authButtons {
+    display: flex;
+    gap: 15px;
+    margin-left: 20px;
+  }
+  
+  .loginBtn, .signupBtn {
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  
+  .loginBtn {
+    border: 2px solid hsl(39, 54%, 55%);
+    color: hsl(39, 54%, 55%);
+  }
+  
+  .signupBtn {
+    border: 2px solid hsl(39, 54%, 55%);
+    color: #100606;
+  }
+  
+  .loginBtn:hover {
+    background: hsl(39, 54%, 85%);
+    color: rgb(7, 7, 7);
+  }
+  
+  .signupBtn:hover {
+    background: hsl(39, 54%, 85%);
+    color: rgb(19, 10, 10);
+  }
+  
+  @media (max-width: 768px) {
+    .nav{
+      width: 86.7%;
+    }
+    .menuButton {
+      display: block;
+      z-index: 10;
+    }
+  
+    .navLinks {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      width: 70%;
+      height: 100vh;
+      background-color: #100606;
+      flex-direction: column;
+      justify-content: center;
+      gap: 30px;
+      transition: right 0.3s ease;
+      padding-top: 40px;
+    }
+  
+    .showMenu {
+      display: block;
+      right: 0;
+    }
+  
+    .navLinks ul {
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+    }
+  
+    .authButtons {
+      flex-direction: column;
+      margin-left: 0;
+      width: 100%;
+      align-items: center;
+    }
+  
+    .loginBtn, .signupBtn {
+      width: 80%;
+      text-align: center;
+      padding: 12px 0;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .logoText {
+      font-size: 14px;
+    }
+    
+    .navLinks {
+      width: 80%;
+    }
+  }
